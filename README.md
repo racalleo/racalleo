@@ -44,6 +44,7 @@ Complemento mi formación académica desarrollando herramientas propias en Pytho
 | # | Repositorio | Descripción |
 |---|---|---|
 | 01 | [Capacidad_Portante_NEC2015](https://github.com/racalleo/Capacidad_Portante_NEC2015) | Calculadora web (Streamlit) de capacidad portante de cimentaciones superficiales — Terzaghi, Meyerhof, Hansen y Vesic — con verificación de factores de seguridad según la NEC (2015) y generación de memoria de cálculo en PDF. |
+| 02 | [ZeroSlope](https://github.com/racalleo/ZeroSlope) | Programa gratuito y de código abierto para Windows de estabilidad de taludes por equilibrio límite: Fellenius, Bishop, Janbu, Spencer y Morgenstern-Price, búsqueda del círculo crítico, sismo pseudo-estático con verificación según NEC, NSR-10 y CE.020, y memoria de cálculo en PDF. |
 
 **Estructuras**
 
